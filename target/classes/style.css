@@ -1,0 +1,57 @@
+/* Styles CSS pour l'application Cabinet Médical */
+
+.root {
+    -fx-font-family: "Arial";
+}
+
+.button {
+    -fx-background-radius: 5;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-opacity: 0.9;
+}
+
+.text-field {
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5;
+}
+
+.text-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-view .column-header {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-padding: 8;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #ecf0f1;
+}
+
+.date-picker {
+    -fx-background-radius: 5;
+}
+
+.combo-box {
+    -fx-background-radius: 5;
+}
+
+.label {
+    -fx-font-size: 14px;
+}
